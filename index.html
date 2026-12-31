@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Watch the NVWA demo video and see everything come to life in A Night at the Museum, created with NVWA and Astra.">
+<title>NVWA | Native 3D Human Generation with Geometry-Aligned Soft Rigging from a Single Image</title>
+<link rel="stylesheet" href="style.css">
+<meta name="citation_title" content="Native 3D Human Generation with Geometry-Aligned Soft Rigging from a Single Image">
+<meta name="citation_author" content="Jiaqi Wang">
+<meta name="citation_author" content="Jiahe Zhu">
+<meta name="citation_author" content="Jing Tian">
+<meta name="citation_author" content="Jiawei Zhang">
+<meta name="citation_author" content="Zhiyang Liang">
+<meta name="citation_author" content="Yiyu Zhuang">
+<meta name="citation_author" content="Hao Zhu">
+<meta name="citation_conference_title" content="The Fifteenth International Conference on Learning Representations">
+<meta name="citation_publication_date" content="2027">
+<meta name="citation_pdf_url" content="https://openreview.net/pdf?id=f0b2AnYdEE">
+<meta name="theme-color" content="#63065f">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="stylesheet" href="paper.css">
+<script src="app.js" defer></script>
+</head>
+<body id="top">
+<div class="notice"><span aria-hidden="true">🎉</span> NVWA has been accepted to <strong>ICLR 2027</strong>!</div>
+<header>
+<h1>Native 3D Human Generation with <br>Geometry-Aligned Soft Rigging from a Single Image</h1>
+<nav aria-label="Project resources"><a href="https://openreview.net/forum?id=f0b2AnYdEE" class="green" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v6h5M9 13h6m-6 4h5"/></svg>Paper</a>
+<button type="button" class="blue pending" aria-label="Code, coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg>Code<span role="tooltip">Coming Soon</span></button>
+<button type="button" class="orange pending" aria-label="Dataset, coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8.5" ry="3"/><path d="M3.5 5v14c0 4 17 4 17 0V5M3.5 12c0 4 17 4 17 0"/></svg>Dataset<span role="tooltip">Coming Soon</span></button>
+<a href="#demo" class="purple"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v18l15-9Z" fill="currentColor" stroke="none"/></svg>Demo Videos</a>
+<button type="button" class="red pending" id="cite-link" aria-label="BibTeX, coming soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3H7c-2 0-2 2-2 4v2q0 3-3 3 3 0 3 3v2c0 2 0 4 2 4h2M15 3h2c2 0 2 2 2 4v2q0 3 3 3-3 0-3 3v2c0 2 0 4-2 4h-2"/></svg>BibTeX<span role="tooltip">Coming Soon</span></button></nav>
+<ul class="authors" aria-label="Authors"><li>Jiaqi Wang<sup>*</sup></li><li>Jiahe Zhu<sup>*</sup></li><li>Jing Tian</li><li>Jiawei Zhang</li><li>Zhiyang Liang</li><li>Yiyu Zhuang<sup>†</sup></li><li>Hao Zhu<sup>†</sup></li></ul>
+<!-- Official university signature: https://www.nju.edu.cn/ndgk/ndbs.htm -->
+<div class="institution"><a href="https://www.nju.edu.cn/en/" target="_blank" rel="noopener"><img src="assets/nju-emblem.png" width="439" height="135" alt="Nanjing University"></a></div>
+<div class="credits"><span><sup>*</sup> Equal contribution</span><span><sup>†</sup> Corresponding authors</span></div>
+<div class="contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:zh@nju.edu.cn">zh@nju.edu.cn</a><a href="mailto:zhuangyiyu@nju.edu.cn">zhuangyiyu@nju.edu.cn</a></div>
+</header>
+<main>
+<section class="demo-card" id="demo" aria-labelledby="demo-heading">
+<h2 id="demo-heading">Demo Video</h2>
+<p>See how NVWA turns a single image into a textured 3D human, fits an SMPL-X body and animates the human.</p>
+<div class="film">
+<video id="movie" controls playsinline preload="none" poster="assets/nvwa-hero.jpg" src="assets/showcase.mp4" aria-labelledby="demo-heading">
+<a href="assets/showcase.mp4">Watch Demo Video</a>
+</video>
+<button class="watch" id="watch" type="button" aria-label="Play Demo Video" aria-controls="movie" hidden>
+<span class="start"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 3v18l15-9z"/></svg><span>2:08</span></span></button>
+</div>
+</section>
+<section class="demo-card" id="museum" aria-labelledby="museum-heading">
+<h2 id="museum-heading">NVWA + Astra — <span>A Night at the Museum</span></h2>
+<p>As night falls, NVWA brings the exhibits to life, from dancers in a Tang dynasty courtyard to astronauts on the Moon.</p>
+<div class="film">
+<video id="museum-movie" controls playsinline preload="none" poster="assets/nocturne.jpg" src="assets/museum.mp4" aria-labelledby="museum-heading">
+<a href="assets/museum.mp4">Watch NVWA + Astra — A Night at the Museum</a>
+</video>
+<button class="watch" id="watch-museum" type="button" aria-label="Play NVWA + Astra — A Night at the Museum" aria-controls="museum-movie" hidden>
+<span class="start"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 3v18l15-9z"/></svg><span>2:39</span></span></button>
+</div>
+</section>
+</main>
+</body>
+</html>

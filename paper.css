@@ -1,0 +1,70 @@
+:root{--nju-purple:#63065f;--accent:var(--nju-purple)}
+body{background:#f8f9fa;color:#252d36}
+.notice{padding:11px 14px;font-size:16px;background:var(--nju-purple);color:#fff;box-shadow:0 2px 7px #43023d1a}
+.notice strong{color:#ffeb92}
+header{padding:clamp(32px,3.65vw,58px) 16px clamp(32px,3.3vw,54px)}
+h1{color:#202934;font-size:clamp(30px,3.05vw,43px);line-height:1.18;letter-spacing:-.029em}
+nav{gap:14px;margin-top:25px}
+nav :is(a,button){font-size:14px;min-height:42px;padding:12px 22px;gap:7px}
+.green{background:#208349}.blue{background:#1275cb}.orange{background:#bb5907}.purple{background:#8c36ac}.red{background:#d6373c}
+.authors{list-style:none;padding:0;display:flex;justify-content:center;flex-wrap:wrap;column-gap:22px;font-size:clamp(16px,1.4vw,19px);margin-top:21px;font-weight:500;max-width:1080px}
+.authors li{position:relative}
+.authors li+li:before{content:"";position:absolute;left:-12px;top:49%;background:#a1a9b0;width:3px;height:3px;border-radius:50%}
+header sup{color:var(--nju-purple);line-height:0;font-weight:600}
+.authors sup{padding-left:2px;font-size:.72em}
+.institution{margin:15px auto 14px;line-height:0}
+.institution a{display:inline-block}
+.institution img{display:block;width:184px;height:auto}
+.credits,.contact{display:flex;align-items:center;justify-content:center;font-size:14px;line-height:1.5;margin:8px auto 0;gap:12px;color:#545f6b}
+.credits span+span:before,.contact a+a:before{display:inline-block;content:"";height:.85em;border-left:1px solid #c5cdd0;vertical-align:-.04em;margin-right:12px}
+.credits sup{font-size:12px}
+.contact{margin-top:9px}
+.contact svg{width:16px;stroke:var(--accent);stroke-width:1.7;fill:none;margin-right:-5px}
+section{border-radius:10px;box-shadow:0 3px 18px #2033410c,0 0 0 1px #20334105}
+h2{font-size:clamp(22px,1.87vw,26px)}
+.demo-card p{margin-top:10px;font-size:16px}
+.demo-card h2{text-wrap:balance}
+.demo-card h2 span{display:inline-block;max-width:100%}
+.film video{background:#080708;object-fit:contain}
+.film{position:relative;margin-top:20px;isolation:isolate}
+.watch{position:absolute;inset:0;width:100%;height:100%;border-radius:8px}
+.start{position:absolute;left:3%;bottom:5%;display:inline-flex;align-items:center;gap:.5em;padding:.66em 1em .66em .78em;background:#fff7e5;color:#28140f;border-radius:2em;box-shadow:0 2px 14px #0004;font:600 clamp(12px,1.18vw,16px)/1 Arial,sans-serif;font-variant-numeric:tabular-nums;transition:background .18s,transform .18s}
+.start svg{width:1.2em;height:1.2em}
+.watch:is(:hover,:focus-visible) .start{background:white;transform:scale(1.055)}
+@media(max-width:980px){
+ .authors{max-width:620px}
+ .authors li:nth-child(5):before{display:none}
+ nav :is(a,button){padding:12px 16px}
+}
+@media(max-width:760px){
+ .notice{font-size:14px}
+ header{padding:30px 14px}
+ h1{font-size:clamp(24px,4.9vw,32px)}
+ h1 br{display:none}
+ nav{gap:8px;max-width:510px;margin-top:19px}
+ nav :is(a,button){font-size:13px;padding:10px 13px;min-height:38px}
+ .authors{margin-top:18px;font-size:16px;line-height:1.8;column-gap:16px}
+ .authors li+li:before{display:none}
+ .institution{margin:12px auto}
+ .institution img{width:158px}
+ .credits,.contact{font-size:13px;gap:8px}
+ .credits span+span:before,.contact a+a:before{margin-right:8px}
+ .demo-card p{font-size:15px}
+ .film{margin-top:15px}
+}
+@media(max-width:430px){
+ nav{max-width:333px}
+ .authors{font-size:15px;column-gap:14px}
+ .contact,.credits{font-size:12px}
+ .contact svg{display:none}
+}
+@media(max-width:359px){
+ .credits,.contact{flex-wrap:wrap;row-gap:3px}
+ .credits span+span:before,.contact a+a:before{display:none}
+}
+
+.pending{position:relative}
+.pending span{position:absolute;bottom:calc(100% + 7px);left:50%;transform:translateX(-50%);border-radius:6px;color:white;background:#222d39;box-shadow:0 3px 10px #0e293225;padding:8px 11px;font-size:13px;font-weight:500;white-space:nowrap;visibility:hidden;pointer-events:none}
+.pending span:after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);border:5px solid transparent;border-top-color:#222d39}
+.pending:is(:focus-visible,.shown) span{visibility:visible}
+@media(hover:hover){.pending:hover span{visibility:visible}}
